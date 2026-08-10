@@ -1,0 +1,13 @@
+com\quickapply\repository\EmailTemplateRepository.class
+com\quickapply\controller\AuthController.class
+com\quickapply\model\JobApplication.class
+com\quickapply\model\User.class
+com\quickapply\repository\UserRepository.class
+com\quickapply\security\JwtAuthenticationFilter.class
+com\quickapply\QuickApplyApplication.class
+com\quickapply\security\SecurityConfig.class
+com\quickapply\security\JwtUtils.class
+com\quickapply\controller\UserProfileController.class
+com\quickapply\controller\JobApplicationController.class
+com\quickapply\model\EmailTemplate.class
+com\quickapply\repository\JobApplicationRepository.class
